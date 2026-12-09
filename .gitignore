@@ -1,0 +1,26 @@
+# data / heavy outputs (kept off GitHub)
+*.gpkg
+*.tif
+*.tiff
+*.vrt
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.parquet
+*.zip
+*.csv
+*.xlsx
+*.docx
+*.npy
+*.npz
+*.pkl
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# secrets
+.env
+*credentials*
+aws_env*.sh
